@@ -1,0 +1,11 @@
+##  Descripción de trabajo en clases
+Durante la clase vimos que era una imagen, los distintos espacios de colores y como estos se diferencian y procesamiento básico de imágenes. Y el desafío que se basaba en implementar un sistema de segmentación por color para detectar patos por su color amarillo mediante el uso de OpenCV para procesar las observaciones del duckiebot; además de la misión extra de publicar en github todos los códigos en el repositorio de desafíos.
+
+##  Desafío
+Durante el desafío fue de mucha ayuda ir a la par con alguien del equipo docente haciendo cosas bastantes parecidas al mismo tiempo que nosotros como grupo, además de casi siempre tener a alguien del equipo docente cerca para poder hacerle preguntas cuando algo no funcionaba o como proseguir cuando nos sentíamos estancados. Esta forma de trabajar particularmente me fue de mucha ayuda a la hora de enfrentar el desafío ya que pude entender mejor que se hacía con cada código (también por una muy buena explicación en clase que dejó conceptos y cosas que no había visto nunca bastante claros), lo que me hizo sentir más segura a la hora de trabajar.
+
+### Dificultades 
+Durante el desafío sentí que hacíamos cosas un poco complicadas y habían momentos en los que sin la ayuda y varias preguntas de más de un ayudante no hubiéramos podido proseguir, especialmente al principio del trabajo en grupo; gracias a esta ayuda pudimos seguir avanzando pero no pudimos completar el desafío a tiempo, sin embargo en mi caso los conceptos y cosas que sí alcanzamos a hacer quedaron mucho más claros en esta ocasión en comparación a otras que si terminamos, con un poco de practica seguramente que como grupo nos podremos mover más rápido en cosas un poco más simples para evitar estos casos.  
+
+##  Aprendizaje
+Durante el desafío aprendí a moverme mucho mejor entre las consolas y cuando son necesarias cada una, transformar el formato de ROS a OpenCV y luego de filtrar los pixeles de la imagen (en este caso la imagen que se está viendo a través de la cámara del duckiebot) cambiar los espacios de colores. 
